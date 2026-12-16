@@ -26,23 +26,12 @@ Tools that delete, remove, archive, overwrite, skip, redeem, or reverse data are
 
 ## How to use it
 
-1. Install the Quok plugin in Claude and connect the bundled **Quok** connector using your free Quok account (no paid Quok Plus subscription is required to connect).
+1. Add Quok from the Claude directory and connect the bundled **Quok** connector using your free Quok account (no paid Quok Plus subscription is required to connect).
 2. Ask Claude about your household week or tell it what to update:
    - "What is on our family calendar this weekend?"
    - "Add oat milk and bread to the shopping list."
    - "Which chores are waiting for my approval, and how many Stars do the kids have?"
    - "Post on the Family Wall that dinner is at 6:30 tonight."
-
-### Standalone skill install
-
-You can also install the skills directly into Claude Code or Codex:
-
-```bash
-npx skills add quoklabs/quok --skill '*' --agent claude-code
-npx skills add quoklabs/quok --skill '*' --agent codex
-```
-
-Replace `'*'` with `quok-calendar`, `quok-lists`, or `quok-chores` to install a single skill.
 
 ## Data handling and privacy
 
