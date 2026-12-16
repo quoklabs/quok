@@ -1,8 +1,8 @@
 {
   "name": "quok",
   "displayName": "Quok",
-  "version": "1.0.0",
-  "description": "Manage your family's shared calendar, task and shopping lists, chores, routines, Stars, and rewards in Quok.",
+  "version": "1.0.1",
+  "description": "Manage your family's shared calendar, lists, chores, Stars, rewards, Family Wall messages, weather, and invite links in Quok.",
   "author": {
     "name": "Quok Labs",
     "url": "https://getquok.com"
@@ -18,7 +18,7 @@
     "chores",
     "household"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://help.getquok.com/assistant/connect-claude-or-chatgpt/",
   "supportUrl": "https://help.getquok.com/",
   "privacyPolicyUrl": "https://getquok.com/privacy",
