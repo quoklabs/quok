@@ -49,8 +49,8 @@ Treat the tool's live input schema as authoritative. Do not invent fields or rel
 - Before deleting a list, resolve it and inspect its contents with `list_family_items`. Do not delete the list if its contents cannot be inspected.
 - If the list contains items, warn that `delete_family_list` permanently removes them and obtain confirmation unless the user already explicitly acknowledged deleting the list and all its items. If the list is empty, treat an explicit request to delete the identified list as confirmation.
 - Use the entity returned by a successful write. Do not repeat a write or perform a lookup solely to rediscover its id.
-- Report the affected list or item briefly. Surface tool errors instead of claiming success.
+- Report the affected list or item briefly. Surface tool errors rather than claiming success.
 
-## Combine with calendar and chores
+## Combine with calendar, chores, and Family Wall
 
-When a request also creates or changes a family event or repeating Star chore, complete the list part with this skill and use `quok-calendar` or `quok-chores` for the rest. Keep each write independently understandable if any call fails.
+When a request also creates or changes a family event, repeating Star chore, or Family Wall message, complete the list part with this skill and use `quok-calendar`, `quok-chores`, or `quok-wall` for the rest. Keep each write independently understandable if any call fails.

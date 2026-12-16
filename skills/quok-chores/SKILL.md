@@ -54,8 +54,8 @@ Treat each tool's live input schema as authoritative. Do not invent fields or re
 - Do not fabricate `Idempotency-Key` headers; the server mints them automatically. Pass `requestId` only when retrying the exact same mutation.
 - Confirm with the user before running destructive operations that overwrite, archive, skip, redeem Stars, or reverse completions/redemptions (`patch_chores_by_id`, `patch_chore_occurrences_by_id`, `post_chore_occurrences_by_id_skip`, `post_chore_occurrences_by_id_reverse`, `patch_rewards_by_id`, `post_rewards_by_id_redeem`, `post_reward_redemptions_by_id_reverse`) unless the user already gave an explicit request targeting that exact item.
 - Remember Star ordering: a completion cannot be reversed while its Stars have already been spent on an unreversed redemption. Reverse the redemption first if the user wants to undo both.
-- Report the resulting state and Star balance briefly. Surface permission or validation errors clearly instead of retrying silently.
+- Report the resulting state and Star balance briefly. Surface permission or validation errors clearly rather than retrying silently.
 
-## Combine with calendar and lists
+## Combine with calendar, lists, and Family Wall
 
-When a request also adds calendar events or shopping/packing list items, complete the chore, routine, Star, or reward part with this skill and use `quok-calendar` or `quok-lists` for the rest.
+When a request also adds calendar events, shopping or packing list items, or Family Wall notes, complete the chore, routine, Star, or reward part with this skill and use `quok-calendar`, `quok-lists`, or `quok-wall` for the rest.

@@ -1,7 +1,7 @@
 {
   "name": "quok",
   "displayName": "Quok",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Manage your family's shared calendar, lists, chores, Stars, rewards, Family Wall messages, weather, and invite links in Quok.",
   "author": {
     "name": "Quok Labs",
@@ -16,6 +16,8 @@
     "tasks",
     "shopping",
     "chores",
+    "wall",
+    "weather",
     "household"
   ],
   "icon": "./.claude-plugin/icon.png",

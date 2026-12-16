@@ -7,9 +7,10 @@ This plugin pairs the remote Quok MCP server (`https://api.getquok.com/mcp`) wit
 ## What is included
 
 - **Quok MCP connector** (`https://api.getquok.com/mcp`): Streamable HTTP server authenticated with OAuth 2.0 (56 tools).
-- **`quok-calendar`**: Find, inspect, create, reschedule, and delete shared family calendar events.
+- **`quok-calendar`**: Find, inspect, create, reschedule, and delete shared family calendar events, and check home or event weather summaries.
 - **`quok-lists`**: Manage family to-do, shopping, grocery, and packing lists and their items.
 - **`quok-chores`**: Manage one-off chores, daily routines, completion approvals, Star balances, and family rewards.
+- **`quok-wall`**: Read, post, edit, pin, unpin, and remove shared Family Wall messages.
 
 ## What Quok's server tools can do (reads, sends, deletes, and access)
 

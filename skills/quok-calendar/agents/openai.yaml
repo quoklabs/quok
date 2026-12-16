@@ -1,6 +1,6 @@
 interface:
   display_name: "Quok Calendar"
-  short_description: "Manage the shared Quok family calendar"
+  short_description: "Manage the shared Quok family calendar and weather"
   default_prompt: "Use $quok-calendar to manage our shared family calendar in Quok."
 
 dependencies:

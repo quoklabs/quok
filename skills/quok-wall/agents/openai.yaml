@@ -1,0 +1,15 @@
+interface:
+  display_name: "Quok Family Wall"
+  short_description: "Read, post, edit, pin, and manage Quok Family Wall messages"
+  default_prompt: "Use $quok-wall to read or update our Family Wall in Quok."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "quok"
+      description: "Quok family calendar, lists, chores, rewards, Family Wall, and weather"
+      transport: "streamable_http"
+      url: "https://api.getquok.com/mcp"
+
+policy:
+  allow_implicit_invocation: true
