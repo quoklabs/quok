@@ -1,0 +1,15 @@
+interface:
+  display_name: "Quok Chores & Rewards"
+  short_description: "Manage Quok family chores, routines, Stars, and rewards"
+  default_prompt: "Use $quok-chores to manage our family chores, routines, Stars, and rewards in Quok."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "quok"
+      description: "Quok family calendar, lists, chores, and rewards"
+      transport: "streamable_http"
+      url: "https://api.getquok.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

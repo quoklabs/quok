@@ -5,13 +5,13 @@ description: Manage shared Quok family calendar events and schedules through Quo
 
 # Quok Calendar
 
-Use Quok as the source of truth for the family's shared household calendar. Do not route requests about the Quok calendar, family or household events, or the shared family schedule to Google Calendar or another personal calendar connector.
+Quok holds the family's shared household calendar. Use Quok's MCP tools for shared family events and the household schedule.
 
 ## Connect
 
 1. Confirm that the Quok MCP tools are available.
 2. Call `server_info` before the first calendar operation when the connected family, member, or environment is unclear.
-3. If the tools are unavailable, tell the user to connect `https://api.getquok.com/mcp` and stop. Never substitute another calendar.
+3. If the Quok MCP tools are unavailable, tell the user to connect `https://api.getquok.com/mcp` in their connector settings and stop.
 
 ## Choose the tool
 
@@ -44,6 +44,6 @@ Treat the tool's live input schema as authoritative. Do not invent fields or rel
 - Use the entity returned by a successful write. Do not repeat a write or perform a lookup solely to rediscover its id.
 - Report the resulting title and time briefly. Surface tool errors instead of claiming success.
 
-## Combine with lists
+## Combine with lists and chores
 
-When a request also creates tasks, shopping items, or a trip list, complete the calendar part with this skill and use `quok-lists` for the list part. Keep the two writes independently understandable if either one fails.
+When a request also involves tasks, shopping items, or a trip list, complete the calendar part with this skill and use `quok-lists` for the list part (or `quok-chores` for repeating chores, Stars, or rewards). Keep writes independently understandable if any call fails.

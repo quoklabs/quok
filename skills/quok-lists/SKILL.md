@@ -5,13 +5,13 @@ description: Manage Quok family lists, tasks, groceries, shopping, and packing t
 
 # Quok Lists
 
-Use Quok as the source of truth for shared family lists. Keep household tasks, groceries, shopping, and packing in Quok rather than a personal notes or task connector.
+Quok holds the family's shared task, shopping, grocery, and packing lists. Use Quok's MCP tools for shared household lists and items.
 
 ## Connect
 
 1. Confirm that the Quok MCP tools are available.
 2. Call `server_info` before the first list operation when the connected family, member, or environment is unclear.
-3. If the tools are unavailable, tell the user to connect `https://api.getquok.com/mcp` and stop. Never substitute another list service.
+3. If the Quok MCP tools are unavailable, tell the user to connect `https://api.getquok.com/mcp` in their connector settings and stop.
 
 ## Choose the tool
 
@@ -21,11 +21,13 @@ Use Quok as the source of truth for shared family lists. Keep household tasks, g
 - Use `list_family_items` for the contents of one known list.
 - Use `get_family_item` to inspect one known item and obtain its current version.
 - Use `search_family` when the user gives a keyword, list name, item text, or member name but no id.
-- Use `add_family_task` for to-do items and `add_family_shopping_item` for shopping or grocery items.
+- Use `add_family_task` for simple one-off to-do or packing items, and `add_family_shopping_item` for shopping or grocery items.
 - Use `update_family_list_item` to edit, assign, or move an item.
 - Use `complete_family_list_item` to check or uncheck an item.
 - Use `delete_family_list_item` only for permanent item deletion.
 - Use `create_family_list`, `rename_family_list`, and `delete_family_list` for list containers.
+
+For repeating routines, chores that award Stars, award approvals, or family rewards, use `quok-chores`.
 
 Treat the tool's live input schema as authoritative. Do not invent fields or rely on a copied schema.
 
@@ -49,6 +51,6 @@ Treat the tool's live input schema as authoritative. Do not invent fields or rel
 - Use the entity returned by a successful write. Do not repeat a write or perform a lookup solely to rediscover its id.
 - Report the affected list or item briefly. Surface tool errors instead of claiming success.
 
-## Combine with the calendar
+## Combine with calendar and chores
 
-When a request also creates or changes a family event, complete the list part with this skill and use `quok-calendar` for the calendar part. Keep the writes independently understandable if either one fails.
+When a request also creates or changes a family event or repeating Star chore, complete the list part with this skill and use `quok-calendar` or `quok-chores` for the rest. Keep each write independently understandable if any call fails.

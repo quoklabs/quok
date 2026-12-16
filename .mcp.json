@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quok": {
+      "type": "http",
+      "url": "https://api.getquok.com/mcp"
+    }
+  }
+}
